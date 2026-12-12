@@ -113,6 +113,8 @@ jobs:
     name: Deploy to kubernetes
     runs-on: [self-hosted, linux, x64, kind-runner]
     needs: push
+    permissions:
+      actions: read
 
     steps:
       - name: Download source code
